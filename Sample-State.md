@@ -8,7 +8,7 @@ Sample State
       3: { id: 3, title: "black shoes", color:"black" , category: "shoes", userId: 1 , imgURL: }
       },
     "outfits" : {
-      1: { itemIds: [1,2,3] , userId: 1 , id: 1, title: "Hot summer outfit"}
+      1: { itemIds: [1,2,3] , userId: 1 , id: 1, title: "Hot summer outfit", imgURL: }
       }
   }
 }
