@@ -15,10 +15,10 @@ Storyboarding this project as well as creating a user experience like no other, 
 ## UI/UX
 The design will be heavily influenced by online shopping stores like Nordstrom and Amazon. White and black theme to provide focus on the clothing items. UI/UX will be the focus of this assignment since it will essentially be one giant CRUD application.
 ## Group Members & Work Breakdown
-- [ ] Closet - ** Brice **
-- [ ] Add items and creating outfits - ** Nuri **
-- [ ] Dashboard and outfits index view - ** Phu **
+- [ ] Closet - **Brice**
+- [ ] Add items and creating outfits - **Nuri**
+- [ ] Dashboard and outfits index view - **Phu**
 ## Plans for getting users and reviews
 Affiliate marketing for the platform would be the best way.
-** Brice, Nuri, & Phu**
+**Brice, Nuri, & Phu**
 
